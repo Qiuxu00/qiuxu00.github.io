@@ -115,6 +115,23 @@
     {
       "title": {
         "format": "richtext",
+        "text": "Two Bits per Weight, One Demo per Task: Data-Efficient W2A4 Quantization of VLA Models",
+        "ops": [
+          {
+            "insert": "Two Bits per Weight, One Demo per Task: Data-Efficient W2A4 Quantization of VLA Models\n"
+          }
+        ]
+      },
+      "authors": "Xuhong Qiu, Zhuoyu Wu, Qiawei Zheng, Wenhui Ou",
+      "venue": "arXiv preprint",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2611.41603",
+      "code": "https://github.com/Qiuxu00/TwoBitsOneDemo",
+      "summary": "Recovers vision-language-action models quantized to 2-bit weights and 4-bit activations using one demonstration per task, and uses fused kernels for efficient inference."
+    },
+    {
+      "title": {
+        "format": "richtext",
         "text": "AGQ: Action-Guided Ultra-Low-Bit Quantization for Vision-Language-Action Models",
         "ops": [
           {
